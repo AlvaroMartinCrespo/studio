@@ -9,6 +9,7 @@ export const profile = {
   title: "Desarrollador Frontend",
   bio: "Desarrollador frontend especializado en páginas web modernas utilizando frameworks de JavaScript, HTML y CSS.",
   image: getImage('portada'),
+  avatar: '/images/alvaro-martin-crespo.webp',
   cvUrl: "https://www.linkedin.com/in/alvaromartincrespo/overlay/1741013461746/single-media-viewer/?profileId=ACoAAD0Hqn0BjOTYp3HNks1A9oUeu0mvWyNStww",
   socials: {
     github: "https://github.com/AlvaroMartinCrespo",

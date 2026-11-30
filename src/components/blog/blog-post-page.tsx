@@ -9,6 +9,7 @@ import { Button } from '@/components/ui/button';
 import { Badge } from '@/components/ui/badge';
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
 import Script from 'next/script';
+import { AuthorBox } from '@/components/blog/author-box';
 
 const siteUrl = 'https://devalvaro.vercel.app';
 
@@ -40,7 +41,9 @@ export function BlogPostPageClient({ post, relatedPosts }: BlogPostPageClientPro
           '@id': `${siteUrl}/#person`,
           '@type': 'Person',
           name: profile.name,
-          url: siteUrl,
+          url: `${siteUrl}/about`,
+          image: `${siteUrl}${profile.avatar}`,
+          sameAs: Object.values(profile.socials),
         },
         publisher: {
           '@id': `${siteUrl}/#person`,
@@ -139,6 +142,8 @@ export function BlogPostPageClient({ post, relatedPosts }: BlogPostPageClientPro
             className="prose dark:prose-invert max-w-none"
             dangerouslySetInnerHTML={{ __html: post.content }}
           />
+
+          <AuthorBox />
 
           {relatedPosts.length > 0 && (
             <aside className="mt-20">
