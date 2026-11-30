@@ -32,6 +32,7 @@ export const skills = [
   { name: 'CSS3', logo: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg' },
   { name: 'JavaScript', logo: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg' },
   { name: 'React', logo: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg' },
+  { name: 'Next.js', logo: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nextjs/nextjs-original.svg' },
   { name: 'Angular', logo: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/angular/angular-original.svg' },
   { name: 'PHP', logo: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/php/php-original.svg' },
   { name: 'Tailwind CSS', logo: 'https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg' },
@@ -123,7 +124,7 @@ export const projects = [
   {
     slug: 'howeb-hotel-booking',
     title: 'Howeb',
-    isFeatured: true,
+    isFeatured: false,
     description: 'Es una pagina de reserva de hoteles, donde se pueden publicar anuncios de hoteles o de habitaciones para alquilar. Tiene sistema de usuarios, sistema de pagos, web responsive y esta hecho en laravel y sql.',
     techStack: ['Laravel', 'SQL', 'Responsive Design'],
     image: getImage('project-howeb'),
@@ -163,7 +164,7 @@ export const projects = [
   {
     slug: 'iris-buscador-viajes',
     title: 'Iris',
-    isFeatured: true,
+    isFeatured: false,
     description: 'Buscador inverso de viajes: en vez de elegir un destino, indicas origen, fechas, viajeros y presupuesto, y la aplicación compara vuelos y alojamiento con Duffel, además de rutas en coche o transporte público con Google Routes, para mostrar primero las escapadas con mejor relación entre coste, distancia y tiempo.',
     techStack: ['React', 'TypeScript', 'Node.js', 'Express'],
     image: getImage('project-iris'),
@@ -173,12 +174,22 @@ export const projects = [
   {
     slug: 'alejandria-biblioteca-personal',
     title: 'Alejandría',
-    isFeatured: true,
+    isFeatured: false,
     description: 'Aplicación web personal de gestión de biblioteca y seguimiento de lectura. Permite organizar libros por leer, en curso y leídos, llevar estadísticas de lectura, hacer backups en JSON e importar datos desde la API de Google Books. Funciona como PWA instalable, sin necesidad de login.',
     techStack: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Appwrite'],
     image: getImage('project-alejandria'),
     liveUrl: 'https://github.com/AlvaroMartinCrespo/alejandria',
     repoUrl: 'https://github.com/AlvaroMartinCrespo/alejandria',
+  },
+  {
+    slug: 'origen-noticias',
+    title: 'Origen',
+    isFeatured: true,
+    description: 'Página web de noticias de actualidad. Cada mañana se genera y se publica un nuevo blog con las noticias del día. Construida con Next.js, Supabase y una API REST.',
+    techStack: ['Next.js', 'Supabase', 'HTML', 'CSS', 'API Rest'],
+    image: getImage('project-origen'),
+    liveUrl: 'https://origennews.vercel.app/',
+    repoUrl: 'https://github.com/AlvaroMartinCrespo/origen',
   }
 ];
 
